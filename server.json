@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.rxlee123/mcp-guard-mcp-server",
   "title": "MCP Guard",
-  "description": "Offline MCP server security checks: manifest lint, breaking schema drift, credential exposure, and strict policy audits.",
+  "description": "Offline MCP security checks for manifests, schema drift, exposed credentials, and policy compliance.",
   "repository": {"url": "https://github.com/rxlee123/mcp-guard-mcp-server", "source": "github"},
   "version": "1.0.0",
   "packages": [{
