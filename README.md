@@ -6,6 +6,12 @@
 - Tools directory: https://rxlee123.github.io/tools/
 - License: MIT
 
+## Glama listing
+
+[![rxlee123/mcp-guard-mcp-server MCP server](https://glama.ai/mcp/servers/rxlee123/mcp-guard-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/rxlee123/mcp-guard-mcp-server)
+
+Deploy or inspect the server from its Glama listing, or try it without installing anything in the [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Tools
 
 | Tool | Purpose |
