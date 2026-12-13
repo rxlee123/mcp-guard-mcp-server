@@ -1,0 +1,67 @@
+# Install mcp-guard-mcp-server
+
+Offline MCP security checks for manifests, schema drift, exposed credentials, and policy compliance. The local stdio server requires no API keys.
+
+## Run with Docker
+
+With Docker running and access to GHCR, start the server with the following command.
+
+```bash
+docker run -i --rm ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.1
+```
+
+For an MCP client, skip the manual start. Merge the entry into your existing settings and restart the client. The client launches Docker and sends JSON-RPC over stdio.
+
+## Claude Desktop, Cursor and Cline
+
+Use `claude_desktop_config.json` for Claude Desktop, `.cursor/mcp.json` for Cursor or `cline_mcp_settings.json` for Cline.
+
+```json
+{
+  "mcpServers": {
+    "mcp-guard": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.1"
+      ]
+    }
+  }
+}
+```
+
+## VS Code
+
+Save the server in `.vscode/mcp.json` and start it from the MCP server list.
+
+```json
+{
+  "servers": {
+    "mcp-guard": {
+      "type": "stdio",
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.1"
+      ]
+    }
+  }
+}
+```
+
+## Run from source
+
+From the repository root with Python 3.10+ in a virtual environment, run the following commands.
+
+```bash
+python -m pip install .
+mcp-guard
+```
+
+## Verify discovery
+
+The client's tool list should include `scan_mcp_manifest`, `diff_mcp_tools`, `scan_agent_secrets`, `audit_mcp_policy`.
