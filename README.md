@@ -1,5 +1,7 @@
 # MCP Guard
 
+<img src="assets/logo-400.png" alt="MCP Guard logo" width="96" height="96">
+
 **Four offline, zero-runtime-dependency MCP security and migration checks.** Inspect tool manifests, review breaking API drift, detect leaked credentials, and enforce a least-privilege policy before deploying an MCP server. Python 3.10+, MIT, stdio JSON-RPC.
 
 - Repository: https://github.com/rxlee123/mcp-guard-mcp-server
