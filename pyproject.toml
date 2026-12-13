@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-guard-mcp-server"
+version = "1.0.0"
+description = "Offline MCP manifest security, policy audit, compatibility diff, and secret scanning tools."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "RannyX"}]
+keywords = ["mcp", "mcp-server", "security", "model-context-protocol", "secret-scanning", "prompt-injection", "json-rpc", "schema-diff"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Security"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://rxlee123.github.io/tools/"
+Repository = "https://github.com/rxlee123/mcp-guard-mcp-server"
+
+[project.scripts]
+mcp-guard = "mcp_guard_mcp_server.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
