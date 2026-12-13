@@ -4,10 +4,10 @@
   "title": "MCP Guard",
   "description": "Offline MCP security checks for manifests, schema drift, exposed credentials, and policy compliance.",
   "repository": {"url": "https://github.com/rxlee123/mcp-guard-mcp-server", "source": "github"},
-  "version": "1.0.1",
+  "version": "1.0.2",
   "packages": [{
     "registryType": "oci",
-    "identifier": "ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.1",
+    "identifier": "ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.2",
     "transport": {"type": "stdio"},
     "runtimeHint": "docker",
     "runtimeArguments": [{"type":"positional","value":"run","valueHint":"docker-subcommand"},{"type":"named","name":"--rm"},{"type":"named","name":"-i"}]

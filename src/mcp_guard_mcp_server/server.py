@@ -3,11 +3,148 @@ import json, sys
 from . import __version__
 from .tools import scan_mcp_manifest, diff_mcp_tools, scan_agent_secrets, audit_mcp_policy
 
-TOOLS=[
- {"name":"scan_mcp_manifest","annotations":{"readOnlyHint":True,"destructiveHint":False,"idempotentHint":True,"openWorldHint":False},"description":"Lint MCP tools/list or mcp.json schemas for missing inputSchema, unbounded strings, risky capabilities, and prompt-injection text.","inputSchema":{"type":"object","properties":{"manifest":{"type":"object","description":"MCP tools/list result or mcp.json manifest"}},"required":["manifest"]}},
- {"name":"diff_mcp_tools","annotations":{"readOnlyHint":True,"destructiveHint":False,"idempotentHint":True,"openWorldHint":False},"description":"Compare old and new MCP tools/list payloads for removed tools, newly required parameters, narrowed types, and enum changes.","inputSchema":{"type":"object","properties":{"old":{"type":"object"},"new":{"type":"object"}},"required":["old","new"]}},
- {"name":"scan_agent_secrets","annotations":{"readOnlyHint":True,"destructiveHint":False,"idempotentHint":True,"openWorldHint":False},"description":"Scan configuration, prompt, or manifest text for exposed credentials; reports locations and types without logging secret values.","inputSchema":{"type":"object","properties":{"text":{"type":"string","maxLength":1000000}},"required":["text"]}},
- {"name":"audit_mcp_policy","annotations":{"readOnlyHint":True,"destructiveHint":False,"idempotentHint":True,"openWorldHint":False},"description":"Evaluate MCP tools against strict allowlist, read-only, and network-egress policy; returns SARIF-style findings and remediation checklist.","inputSchema":{"type":"object","properties":{"manifest":{"type":"object"},"allowed_tools":{"type":"array","items":{"type":"string","maxLength":128}},"allow_network":{"type":"boolean"},"read_only":{"type":"boolean"}},"required":["manifest"]}}
+TOOLS = [
+    {
+        "name": "scan_mcp_manifest",
+        "annotations": {
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
+        "description": "Lint a single MCP tool catalog for missing schemas, unbounded strings, risky capabilities and suspicious instructions in descriptions.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "manifest": {
+                    "type": "object",
+                    "description": "MCP tools/list result or manifest containing tool definitions.",
+                    "examples": [
+                        {
+                            "tools": [
+                                {
+                                    "name": "lookup",
+                                    "description": "Read a local note.",
+                                    "inputSchema": {"type": "object", "properties": {}},
+                                }
+                            ]
+                        }
+                    ],
+                }
+            },
+            "required": ["manifest"],
+        },
+    },
+    {
+        "name": "diff_mcp_tools",
+        "annotations": {
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
+        "description": "Compare two MCP catalogs for client compatibility. Report removed tools, newly required parameters, narrowed types and enum changes.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "old": {
+                    "type": "object",
+                    "description": "Previously published tools/list result used by existing clients.",
+                    "examples": [
+                        {
+                            "tools": [
+                                {
+                                    "name": "lookup",
+                                    "description": "Read a local note.",
+                                    "inputSchema": {"type": "object", "properties": {}},
+                                }
+                            ]
+                        }
+                    ],
+                },
+                "new": {
+                    "type": "object",
+                    "description": "Proposed tools/list result to check against the old catalog.",
+                    "examples": [{"tools": []}],
+                },
+            },
+            "required": ["old", "new"],
+        },
+    },
+    {
+        "name": "scan_agent_secrets",
+        "annotations": {
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
+        "description": "Review configuration, prompt or manifest text locally for possible exposed credentials. Returns finding types and locations without echoing matched values.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "text": {
+                    "type": "string",
+                    "maxLength": 1000000,
+                    "description": "Plain text to review. Pass the content directly, without a file path.",
+                    "examples": ["mode = offline"],
+                }
+            },
+            "required": ["text"],
+        },
+    },
+    {
+        "name": "audit_mcp_policy",
+        "annotations": {
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
+        "description": "Check a tool catalog against local allowlist, read-only and network rules. Return policy findings and a remediation checklist.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "manifest": {
+                    "type": "object",
+                    "description": "Tool definitions to evaluate against the supplied policy.",
+                    "examples": [
+                        {
+                            "tools": [
+                                {
+                                    "name": "lookup",
+                                    "description": "Read a local note.",
+                                    "inputSchema": {"type": "object", "properties": {}},
+                                }
+                            ]
+                        }
+                    ],
+                },
+                "allowed_tools": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "maxLength": 128,
+                        "description": "Exact tool name from the catalog.",
+                        "examples": ["lookup"],
+                    },
+                    "description": "Permit only these tool names. An empty or omitted list disables name filtering.",
+                    "examples": [["lookup"]],
+                },
+                "allow_network": {
+                    "type": "boolean",
+                    "description": "Set true to permit network capabilities. Defaults to false.",
+                    "examples": [False],
+                },
+                "read_only": {
+                    "type": "boolean",
+                    "description": "Set true to flag write capabilities. Defaults to true.",
+                    "examples": [True],
+                },
+            },
+            "required": ["manifest"],
+        },
+    },
 ]
 
 def call(name,args):

@@ -55,7 +55,7 @@ python3 -m unittest discover -s tests -v
 
 ## Distribution
 
-MCP Registry and GHCR metadata: [`server.json`](server.json). Container: `ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.1`.
+MCP Registry and GHCR metadata: [`server.json`](server.json). Container: `ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.2`.
 
 ## More MCP tooling
 
