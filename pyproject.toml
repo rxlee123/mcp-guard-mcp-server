@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mcp-guard-mcp-server"
-version = "1.0.0"
+version = "1.0.1"
 description = "Offline MCP manifest security, policy audit, compatibility diff, and secret scanning tools."
 readme = "README.md"
 license = {text = "MIT"}
