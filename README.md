@@ -61,6 +61,8 @@ MCP Registry and GHCR metadata: [`server.json`](server.json). Container: `ghcr.i
 
 ## More MCP tooling
 
+To distinguish a malformed `tools/call` exchange from a policy denial, inspect a redacted trace in the [MCP JSON-RPC Debugger](https://rxlee123.github.io/tools/mcp-jsonrpc-debugger.html) or [lint JSONL offline with Python](https://gist.github.com/rxlee123/b56d9a56025f1196ecb3f33c78b92141).
+
 Browse the RannyX tools directory: [https://rxlee123.github.io/tools/](https://rxlee123.github.io/tools/).
 
 Try the free interactive [MCP Guard Policy Simulator](https://rxlee123.github.io/tools/mcp-guard-policy-simulator.html) in your browser — no install, upload, or account required.
