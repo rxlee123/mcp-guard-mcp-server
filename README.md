@@ -74,6 +74,7 @@ Try the free interactive [MCP Guard Policy Simulator](https://rxlee123.github.io
 To review tool documentation separately from policy checks, score `tools/list` JSON in the [MCP TDQS Scorer](https://rxlee123.github.io/tools/mcp-tdqs-scorer.html) or run the [offline Python CLI](https://gist.github.com/rxlee123/2a8983b7045db001c60e654a8358eb1c).
 
 Use [mcp_concurrency_audit.py](https://gist.github.com/rxlee123/141a40d74fc64af9a9d3bf39735cdded) to estimate how retries affect queue saturation.
+Compare retry budgets in the [MCP Concurrency & Timeout Planner](https://rxlee123.github.io/tools/mcp-latency-concurrency-planner.html).
 
 - **MCP Guard & Eval Pro Kit — $15:** [Gumroad](https://rxlee3.gumroad.com/l/qbytca)
 - **5-in-1 Suite — $39:** [Gumroad](https://rxlee3.gumroad.com/l/qklfjg)
