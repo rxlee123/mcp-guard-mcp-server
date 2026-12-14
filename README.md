@@ -77,6 +77,8 @@ Check local tool descriptions with the [prompt injection and MCP tool poisoning 
 
 Use [mcp_concurrency_audit.py](https://gist.github.com/rxlee123/141a40d74fc64af9a9d3bf39735cdded) to estimate how retries affect queue saturation.
 
+To test when a client should stop calling a tool, simulate the loop in the [Agent Tool-Loop Budget Guard](https://rxlee123.github.io/tools/agent-tool-loop-budget-guard.html).
+
 Set spending limits for agent loops with [agent_loop_budget_guard.py](https://gist.github.com/rxlee123/fda7178725326624666e65be56c3cc01).
 Compare retry budgets in the [MCP Concurrency & Timeout Planner](https://rxlee123.github.io/tools/mcp-latency-concurrency-planner.html).
 
