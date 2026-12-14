@@ -65,6 +65,8 @@ Browse the RannyX tools directory: [https://rxlee123.github.io/tools/](https://r
 
 Try the free interactive [MCP Guard Policy Simulator](https://rxlee123.github.io/tools/mcp-guard-policy-simulator.html) in your browser — no install, upload, or account required.
 
+To review tool documentation separately from policy checks, score `tools/list` JSON in the [MCP TDQS Scorer](https://rxlee123.github.io/tools/mcp-tdqs-scorer.html) or run the [offline Python CLI](https://gist.github.com/rxlee123/2a8983b7045db001c60e654a8358eb1c).
+
 - **MCP Guard & Eval Pro Kit — $15:** [Gumroad](https://rxlee3.gumroad.com/l/qbytca)
 - **5-in-1 Suite — $39:** [Gumroad](https://rxlee3.gumroad.com/l/qklfjg)
 
