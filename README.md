@@ -63,6 +63,8 @@ MCP Registry and GHCR metadata: [`server.json`](server.json). Container: `ghcr.i
 
 Browse the RannyX tools directory: [https://rxlee123.github.io/tools/](https://rxlee123.github.io/tools/).
 
+Try the free interactive [MCP Guard Policy Simulator](https://rxlee123.github.io/tools/mcp-guard-policy-simulator.html) in your browser — no install, upload, or account required.
+
 - **MCP Guard & Eval Pro Kit — $15:** [Gumroad](https://rxlee3.gumroad.com/l/qbytca)
 - **5-in-1 Suite — $39:** [Gumroad](https://rxlee3.gumroad.com/l/qklfjg)
 
