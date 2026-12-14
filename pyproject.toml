@@ -17,6 +17,7 @@ dependencies = []
 [project.urls]
 Homepage = "https://rxlee123.github.io/tools/"
 Repository = "https://github.com/rxlee123/mcp-guard-mcp-server"
+Documentation = "https://github.com/rxlee123/mcp-guard-mcp-server#readme"
 
 [project.scripts]
 mcp-guard = "mcp_guard_mcp_server.server:main"
