@@ -41,6 +41,8 @@ docker build -t mcp-guard .
 docker run --rm -i mcp-guard
 ```
 
+To use the published image instead of building locally, select `mcp-guard` in the [MCP Multi-Client Config Generator](https://rxlee123.github.io/tools/mcp-client-config-generator.html) and copy the JSON for your client.
+
 The process speaks newline-delimited JSON-RPC over stdin/stdout. Configure `mcp-guard` as a stdio MCP server in your client. Send `initialize`, then `notifications/initialized`; invoke tools via `tools/call`. Input examples are passed inline as JSON arguments (no file access is performed by the server).
 
 ### Example: call a tool
