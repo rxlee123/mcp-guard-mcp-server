@@ -71,6 +71,7 @@ To review tool documentation separately from policy checks, score `tools/list` J
 
 - **MCP Guard & Eval Pro Kit — $15:** [Gumroad](https://rxlee3.gumroad.com/l/qbytca)
 - **5-in-1 Suite — $39:** [Gumroad](https://rxlee3.gumroad.com/l/qklfjg)
+- **7-in-1 All-Access Suite — $49:** [Gumroad](https://rxlee3.gumroad.com/l/memccg) · Save $80 compared with buying all seven kits separately.
 
 ## GitHub topics
 
