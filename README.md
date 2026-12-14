@@ -76,6 +76,8 @@ To review tool documentation separately from policy checks, score `tools/list` J
 Check local tool descriptions with the [prompt injection and MCP tool poisoning smoke test](https://gist.github.com/rxlee123/c5d8839dae4f93d50e09e2a28606ee0e).
 
 Use [mcp_concurrency_audit.py](https://gist.github.com/rxlee123/141a40d74fc64af9a9d3bf39735cdded) to estimate how retries affect queue saturation.
+
+Set spending limits for agent loops with [agent_loop_budget_guard.py](https://gist.github.com/rxlee123/fda7178725326624666e65be56c3cc01).
 Compare retry budgets in the [MCP Concurrency & Timeout Planner](https://rxlee123.github.io/tools/mcp-latency-concurrency-planner.html).
 
 - **MCP Guard & Eval Pro Kit — $15:** [Gumroad](https://rxlee3.gumroad.com/l/qbytca)
