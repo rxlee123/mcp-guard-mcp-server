@@ -1,4 +1,6 @@
 # MCP Guard
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rxlee123-mcp-guard-mcp-server-9a35515a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rxlee123-mcp-guard-mcp-server-9a35515a)
+
 
 <img src="assets/logo-400.png" alt="MCP Guard logo" width="96" height="96">
 
